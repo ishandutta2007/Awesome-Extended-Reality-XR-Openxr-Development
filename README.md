@@ -5,12 +5,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sindresorhus/awesome"><img src="https://img.shields.io/badge/Awesome-Ecosystem-FC60A8?style=flat-square&logo=awesomelists&logoColor=white" alt="Awesome"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-Ecosystem-FC60A8?style=flat-square&logo=awesomelists&logoColor=white" alt="Awesome"/></a>
   <a href="https://www.khronos.org/openxr/"><img src="https://img.shields.io/badge/OpenXR-1.1_Standard-green?style=flat-square&logo=khronosgroup&logoColor=white" alt="OpenXR Standard"/></a>
   <a href="https://immersiveweb.dev/"><img src="https://img.shields.io/badge/WebXR-W3C_Immersive_Web-blue?style=flat-square&logo=w3c&logoColor=white" alt="WebXR"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development?style=social" alt="GitHub stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development?style=social" alt="GitHub forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?style=social" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 ---
@@ -29,8 +32,9 @@ Whether you are targeting **Apple Vision Pro (visionOS)**, **Meta Quest (Horizon
 - [☁️ SaaS & Commercial Spatial Platforms](#️-saas--commercial-spatial-platforms)
 - [💻 Open-Source GitHub Projects](#-open-source-github-projects)
 - [🛠️ How to Contribute](#️-how-to-contribute)
+- [📈 Star History](#-star-history)
 - [⚠️ Disclaimer](#️-disclaimer)
-- [💖 Support & Community](#-support--community)
+- [💖 Support & Thank You](#-support--thank-you)
 
 ---
 
@@ -101,15 +105,24 @@ Contributions are warmly welcomed! Help expand and maintain the ecosystem:
 
 ---
 
-## ⚠️ Disclaimer
+## 💖 Support & Thank You
 
-Product names, logos, and brands are property of their respective owners (Khronos Group, Apple, Meta, Sony, Qualcomm, Epic Games, Unity, ByteDance, HTC). All company and service names used in this repository are for identification and informational purposes only.
+Thank you for visiting and supporting the **Awesome Extended Reality (XR) & OpenXR Development** ecosystem!
+
+If you find this curated spatial computing resource helpful:
+- ⭐ **Star this repository** to help other spatial computing engineers and XR developers discover it!
+- 🍴 **Fork and contribute** to keep entries, runtimes, and SDK pricing up to date.
+- 📢 **Share it** across developer communities on LinkedIn, X/Twitter, Reddit, and Discord.
+- ☕ **Buy a coffee & sponsor**: Support continuous development and updates via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007).
 
 ---
 
-## 💖 Support & Community
+## 📈 Star History
 
-If you find this curated OpenXR & Extended Reality guide valuable:
-- ⭐ **Star this repository** to support discovery!
-- 📢 **Share with other spatial computing and OpenXR developers** across LinkedIn, X/Twitter, and Discord.
-- 💬 Join the discussion on immersive web, OpenXR runtimes, and next-generation 3D spatial computing.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development&tppe=date&legend=top-left)
+
+---
+
+## ⚠️ Disclaimer
+
+Product names, logos, and brands are property of their respective owners (Khronos Group, Apple, Meta, Sony, Qualcomm, Epic Games, Unity, ByteDance, HTC). All company and service names used in this repository are for identification and informational purposes only.
