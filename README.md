@@ -10,7 +10,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-Ecosystem-FC60A8?style=flat-square&logo=awesomelists&logoColor=white" alt="Awesome"/></a>
   <a href="https://www.khronos.org/openxr/"><img src="https://img.shields.io/badge/OpenXR-1.1_Standard-green?style=flat-square&logo=khronosgroup&logoColor=white" alt="OpenXR Standard"/></a>
   <a href="https://immersiveweb.dev/"><img src="https://img.shields.io/badge/WebXR-W3C_Immersive_Web-blue?style=flat-square&logo=w3c&logoColor=white" alt="WebXR"/></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development?style=social" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Extended-Reality-XR-Openxr-Development?style=social" alt="GitHub forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?style=social" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -71,7 +71,7 @@ The industry demonstrates a bifurcated market structure:
 
 *Sorted in descending order by GitHub stargazer count.*
 
-| Repository | GitHub Stars | License | Description |
+| Repository | GitHub_Stars | License | Description |
 | :--- | :--- | :--- | :--- |
 | **[godotengine/godot](https://github.com/godotengine/godot)** | [![Stars](https://img.shields.io/github/stars/godotengine/godot?style=social&color=white)](https://github.com/godotengine/godot/stargazers) | MIT License | Feature-packed open-source 2D and 3D game engine featuring native OpenXR 1.1 support, VR/AR tracking, and standalone export for Meta Quest and PCVR. |
 | **[mrdoob/three.js](https://github.com/mrdoob/three.js)** | [![Stars](https://img.shields.io/github/stars/mrdoob/three.js?style=social&color=white)](https://github.com/mrdoob/three.js/stargazers) | MIT License | The leading JavaScript 3D library with full WebXR Device API integration, controller tracking, spatial audio, and immersive browser experiences. |
